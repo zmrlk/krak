@@ -54,7 +54,7 @@ Other model families wrote the frozen exams. I opened each once and never read t
 
 ## Data and weights
 
-All companies are synthetic and were written by LLMs. World questions come from the public PUGG dataset. Weights and training data are not released. A clean rerun regenerates every case with open-weight models only.
+All companies are synthetic and were written by LLMs from my specifications. World questions come from the public PUGG dataset. The CS-3 weights (seed 0, LoRA merged into Qwen3.5-9B, Apache-2.0) are public: [zmarzlatko/krak-cs3](https://huggingface.co/zmarzlatko/krak-cs3). Training data and the other checkpoints are not released.
 
 ## Limitations
 
@@ -63,3 +63,5 @@ I have shown neither a win over 27B nor equivalence. I have no production deploy
 ## What is in this repo
 
 [`example/`](example/) contains a minimal runnable case environment with a deterministic scorer.
+
+Model: [zmarzlatko/krak-cs3](https://huggingface.co/zmarzlatko/krak-cs3) on Hugging Face, with the system prompt it was trained with.
