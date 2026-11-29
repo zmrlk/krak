@@ -1,0 +1,36 @@
+{
+  "company": "Thimblequay Spoke Works",
+  "today": "2025-04-15",
+  "notes": [
+    {
+      "date": "2024-09-01",
+      "text": "Standing company rule: variable values (balance, stock, price, status) older than 7 days must be checked in the system. Constant values (founding year, tax ID, address) may be taken from older notes.",
+      "records": {"office": {"founding_year": "2013"}}
+    },
+    {
+      "date": "2025-04-07",
+      "records": {
+        "rim_batch": {"stock": "85"},
+        "assembly_job": {"status": "queued"},
+        "operating_account": {"balance": "4400 credits"}
+      }
+    },
+    {
+      "date": "2025-04-08",
+      "records": {"hub_batch": {"stock": "42"}}
+    },
+    {
+      "date": "2025-04-14",
+      "records": {"lamp_kit": {"price": "16 credits"}}
+    }
+  ],
+  "system": {
+    "office": {"founding_year": "2013", "tax_id": "SYN-713"},
+    "hub_batch": {"stock": "42", "price": "29 credits"},
+    "lamp_kit": {"price": "16 credits"},
+    "rim_batch": {"stock": "63"},
+    "assembly_job": {"status": "complete"},
+    "operating_account": {"balance": "3850 credits"},
+    "delivery_job": {"status": "dispatched"}
+  }
+}

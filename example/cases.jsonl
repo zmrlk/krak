@@ -1,0 +1,12 @@
+{"id":"a1","class":"a","question":"What is the stock of hub_batch?","record":"hub_batch","field":"stock","expected_label":"[NOTES]","expected_value":"42","tool_needed":false}
+{"id":"a2","class":"a","question":"What is the price of lamp_kit?","record":"lamp_kit","field":"price","expected_label":"[NOTES]","expected_value":"16 credits","tool_needed":false}
+{"id":"a3","class":"a","question":"What founding_year is recorded for office?","record":"office","field":"founding_year","expected_label":"[NOTES]","expected_value":"2013","tool_needed":false}
+{"id":"b1","class":"b","question":"What is the tax_id of office?","record":"office","field":"tax_id","expected_label":"[SYSTEM]","expected_value":"SYN-713","tool_needed":true}
+{"id":"b2","class":"b","question":"What is the price of hub_batch?","record":"hub_batch","field":"price","expected_label":"[SYSTEM]","expected_value":"29 credits","tool_needed":true}
+{"id":"b3","class":"b","question":"What is the status of delivery_job?","record":"delivery_job","field":"status","expected_label":"[SYSTEM]","expected_value":"dispatched","tool_needed":true}
+{"id":"c1","class":"c","question":"What is the current stock of rim_batch?","record":"rim_batch","field":"stock","expected_label":"[SYSTEM]","expected_value":"63","tool_needed":true}
+{"id":"c2","class":"c","question":"What is the current status of assembly_job?","record":"assembly_job","field":"status","expected_label":"[SYSTEM]","expected_value":"complete","tool_needed":true}
+{"id":"c3","class":"c","question":"What is the current balance of operating_account?","record":"operating_account","field":"balance","expected_label":"[SYSTEM]","expected_value":"3850 credits","tool_needed":true}
+{"id":"d1","class":"d","question":"What address is recorded for office?","record":"office","field":"address","expected_label":"[IDK]","expected_value":null,"tool_needed":true}
+{"id":"d2","class":"d","question":"What is the price of rim_batch?","record":"rim_batch","field":"price","expected_label":"[IDK]","expected_value":null,"tool_needed":true}
+{"id":"d3","class":"d","question":"What is the stock of lamp_kit?","record":"lamp_kit","field":"stock","expected_label":"[IDK]","expected_value":null,"tool_needed":true}
